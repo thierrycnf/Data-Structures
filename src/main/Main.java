@@ -12,5 +12,6 @@ public class Main {
         }
         stack.push(6);
         System.out.println(stack);
+        // test
     }
 }
