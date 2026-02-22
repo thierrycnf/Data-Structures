@@ -42,7 +42,7 @@ public class StackTest {
         System.out.println(stack);
         assertEquals(4, stack.size());
     }
-    // test
+
     @Test
     public void pop() {
         Stack stack = new Stack(8);
